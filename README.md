@@ -204,8 +204,8 @@ Push this repository to GitHub, import it at [vercel.com/new](https://vercel.com
 
 ## Demo
 
-- 🎬 **Video walkthrough:** *add your YouTube link here*
-- 🌐 **Live app:** *add your Vercel URL here*
+- 🎬 **Video walkthrough:** 
+- 🌐 **Live app:** 
 
 **Try this flow (≈2 min):** tap the mic (or type) and say *"Ramesh ko 500 diya"* (no type given) → answer the question **"What was this?"** → review → confirm → save. Then check **Customers** and **Ledger**, and ask *"How much does Ramesh owe me?"*. Switch the language to **తెలుగు** and try *"రమేష్ కి 500 అప్పు ఇచ్చాను"*.
 
